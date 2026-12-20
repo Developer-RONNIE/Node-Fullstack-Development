@@ -22,7 +22,7 @@ Web Development is broadly divided into two phases:
 ## 3. Tools Needed to Start
 To write and run frontend code, you need two things:
 1. **A Code Editor:** A place to write code.
-   - Think of it like **Notepad with superpowers** (syntax highlighting, auto-completion, extensions, shortcuts).
+   - Think of it like **Notepad with built-in developer features** (syntax highlighting, auto-completion, extensions, shortcuts).
    - **VS Code (Visual Studio Code):** The primary editor used for learning HTML, CSS, and JS fundamentals.
    - *(AI-assisted editors like Cursor can be used later, but learning fundamentals in VS Code builds strong habits.)*
 2. **A Web Browser:** Chrome, Edge, Brave, or Firefox to render, inspect, and test your code.

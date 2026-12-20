@@ -7,7 +7,7 @@
 ### Web & Environment
 - **Frontend Development:** Everything a user sees and interacts with in the browser (built with HTML, CSS, and JavaScript).
 - **Backend Development:** Server-side logic, databases, and APIs running behind the scenes.
-- **Code Editor (VS Code):** A text editor with developer tools ("superpowers") like Emmet shortcuts, syntax highlighting, and extensions.
+- **Code Editor (VS Code):** A text editor with built-in developer features like Emmet shortcuts, syntax highlighting, and extensions.
 - **File vs. Folder:** A **file** stores a single type of data (e.g., `.html`, `.css`, `.js`); a **folder** is a container that organizes multiple files.
 - **File Extension:** The suffix after the dot (e.g., `.html`, `.css`, `.js`) that tells the OS and browser how to interpret the file.
 - **Boilerplate:** Default starter code required to structure a document before writing main logic (e.g., `!` + `Enter` in VS Code for HTML5).
