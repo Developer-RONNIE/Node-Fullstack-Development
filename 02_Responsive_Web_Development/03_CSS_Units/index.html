@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>03 — CSS Units</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- 1. Fixed Pixels (px) vs Parent Percentage (%) -->
+  <section class="demo-section">
+    <h2>1. Fixed (px) vs. Percentage (%)</h2>
+    <div class="px-box">Fixed 200px × 120px</div>
+    <div class="pct-parent">
+      <div class="pct-child">50% of Parent</div>
+    </div>
+  </section>
+
+  <!-- 2. Viewport Units: vw, vh, vmax, vmin -->
+  <section class="demo-section">
+    <h2>2. Viewport Units (Resize Browser Window!)</h2>
+    <h1 class="vw-heading">Responsive Text (5vw)</h1>
+    <div class="vmax-box">20vmax × 20vmax</div>
+    <div class="vmin-box">20vmin × 20vmin</div>
+  </section>
+
+  <!-- 3. Typography & Relative Units: em vs rem -->
+  <section class="demo-section em-parent">
+    <h2>3. em (Parent-Relative) vs. rem (Root-Relative)</h2>
+    <p class="em-text">2em (2 × parent's 20px = 40px)</p>
+    <p class="rem-text">1.5rem (1.5 × root's 16px = 24px)</p>
+  </section>
+
+  <!-- 4. Character (ch) & Line-Height (lh) Units -->
+  <section class="demo-section">
+    <h2>4. Character (ch) &amp; Line-Height (lh)</h2>
+    <p class="ch-text">This paragraph wraps at roughly 25 characters per line.</p>
+    <p class="lh-text">This paragraph has margin-top: 2lh (2 lines of space above).</p>
+  </section>
+</body>
+</html>

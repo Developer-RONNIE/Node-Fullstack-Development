@@ -1,0 +1,113 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, sans-serif;
+}
+
+body {
+  background-color: #111;
+  color: #fff;
+  padding: 24px;
+}
+
+.demo-section {
+  border: 1px solid #333;
+  padding: 16px;
+  margin-bottom: 24px;
+  border-radius: 8px;
+}
+
+.demo-section h2 {
+  font-size: 18px;
+  color: #38bdf8;
+  margin-bottom: 12px;
+}
+
+/* =========================================================
+   1. PIXELS (px) vs PERCENTAGE (%)
+   - `px`: Fixed size; does NOT resize with parent or screen.
+   - `%`: Relative to the PARENT element's dimensions.
+   ========================================================= */
+.px-box {
+  width: 200px;
+  height: 80px;
+  background-color: crimson;
+  padding: 10px;
+  margin-bottom: 12px;
+}
+
+.pct-parent {
+  width: 400px;
+  height: 120px;
+  background-color: #1e3a8a;
+  padding: 10px;
+}
+
+.pct-child {
+  width: 50%;  /* 50% of 400px = 200px */
+  height: 50%; /* 50% of 120px = 60px */
+  background-color: lightseagreen;
+  padding: 8px;
+}
+
+/* =========================================================
+   2. VIEWPORT UNITS (vw, vh, vmax, vmin)
+   - `vw` (Viewport Width): 1vw = 1% of screen width.
+   - `vh` (Viewport Height): 1vh = 1% of screen height.
+   - `vmax`: Picks whichever is LARGER (vw or vh).
+   - `vmin`: Picks whichever is SMALLER (vw or vh).
+   ========================================================= */
+.vw-heading {
+  font-size: 5vw;
+  margin-bottom: 12px;
+}
+
+.vmax-box {
+  width: 20vmax;
+  height: 10vmax;
+  background-color: #7c3aed;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.vmin-box {
+  width: 20vmin;
+  height: 10vmin;
+  background-color: #059669;
+  padding: 10px;
+}
+
+/* =========================================================
+   3. em vs rem
+   - `em`: Relative to the PARENT element's font-size.
+   - `rem` (Root em): Relative to the ROOT (<html>) font-size (default 16px).
+   ========================================================= */
+.em-parent {
+  font-size: 20px; /* Changing this scales all `em` children */
+}
+
+.em-text {
+  font-size: 2em; /* 2 * 20px = 40px */
+}
+
+.rem-text {
+  font-size: 1.5rem; /* 1.5 * 16px = 24px (ignores parent 20px) */
+}
+
+/* =========================================================
+   4. ch (Character Width) & lh (Line Height)
+   - `ch`: Width of the "0" character in the current font.
+   - `lh`: Equal to 1 line-height of the element.
+   ========================================================= */
+.ch-text {
+  width: 25ch;
+  background-color: #222;
+  padding: 8px;
+}
+
+.lh-text {
+  margin-top: 2lh;
+  background-color: #222;
+  padding: 8px;
+}
