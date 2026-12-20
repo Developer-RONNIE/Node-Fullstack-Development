@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>03 — HTML Basics</title>
+</head>
+<body>
+  <!-- =========================================================
+       1. HEADINGS (<h1> to <h6>)
+       HTML has 6 heading levels (no <h7>).
+       <h1> is the largest/highest-priority; <h6> is smallest.
+       ========================================================= -->
+  <h1>Heading 1 (Largest)</h1>
+  <h2>Heading 2</h2>
+  <h3>Heading 3</h3>
+  <h4>Heading 4</h4>
+  <h5>Heading 5</h5>
+  <h6>Heading 6 (Smallest)</h6>
+
+  <hr />
+
+  <!-- =========================================================
+       2. PARAGRAPHS (<p>), LINE BREAK (<br>), HORIZONTAL RULE (<hr>)
+       - <br> and <hr> are self-closing tags (no closing tag).
+       - VS Code tip: type `lorem20` + Enter for 20 dummy words.
+       ========================================================= -->
+  <p>
+    Hello and welcome to web development.<br />
+    This line appears after a &lt;br&gt; line break.
+  </p>
+  <p>
+    Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quidem.
+  </p>
+
+  <hr />
+
+  <!-- =========================================================
+       3. LISTS: Ordered (<ol>) vs Unordered (<ul>)
+       Both use <li> (List Item) inside.
+       ========================================================= -->
+  <h3>Ordered List (&lt;ol&gt; — Numbered)</h3>
+  <ol>
+    <li>Paneer</li>
+    <li>Rice</li>
+    <li>Spices</li>
+  </ol>
+
+  <h3>Unordered List (&lt;ul&gt; — Bulleted)</h3>
+  <ul>
+    <li>Paneer</li>
+    <li>Rice</li>
+    <li>Spices</li>
+  </ul>
+
+  <hr />
+
+  <!-- =========================================================
+       4. IMAGES (<img>) & ATTRIBUTES
+       - <img> is self-closing.
+       - `src`: image URL or local path.
+       - `alt`: fallback text shown if the image fails to load.
+       ========================================================= -->
+  <h3>Image with Fallback (&lt;img&gt;)</h3>
+  <img
+    src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=400"
+    alt="Laptop coding setup"
+    width="300"
+  />
+  <!-- Try changing `src` to a broken URL to see the `alt` text appear! -->
+
+  <hr />
+
+  <!-- =========================================================
+       5. HYPERLINKS (<a> — Anchor Tag)
+       `href` specifies the destination URL.
+       ========================================================= -->
+  <h3>Hyperlink (&lt;a&gt;)</h3>
+  <a href="https://developer.mozilla.org" target="_blank">
+    Visit MDN Web Docs
+  </a>
+
+  <hr />
+
+  <!-- =========================================================
+       6. FORMS & INPUTS (<form>, <input>)
+       - <form> is a container for input fields.
+       - `placeholder` shows hint text until the user types.
+       ========================================================= -->
+  <h3>Forms &amp; Input Types</h3>
+  <form>
+    <input type="text" placeholder="Enter your name" /><br /><br />
+    <input type="password" placeholder="Enter password" /><br /><br />
+    <input type="date" /><br /><br />
+    <input type="color" /> Pick a color<br /><br />
+    <label><input type="checkbox" /> I agree to terms &amp; conditions</label><br /><br />
+    <!-- Give radio inputs the same `name` so only one can be selected -->
+    <label><input type="radio" name="gender" /> Male</label>
+    <label><input type="radio" name="gender" /> Female</label>
+  </form>
+
+  <hr />
+
+  <!-- =========================================================
+       7. VIDEO (<video>)
+       - Modern browsers block `autoplay` with sound, so pair
+         `autoplay`, `loop`, and `muted` together.
+       - `controls` adds play/pause/volume UI.
+       ========================================================= -->
+  <h3>Video Tag (&lt;video&gt;)</h3>
+  <video
+    src="https://www.w3schools.com/html/mov_bbb.mp4"
+    width="320"
+    autoplay
+    loop
+    muted
+    controls
+  ></video>
+
+  <hr />
+
+  <!-- =========================================================
+       8. CONTAINERS (<div>) & SEMANTIC HTML
+       - <div> groups elements for layout & styling.
+       - Semantic tags (<main>, <nav>, <section>, <footer>)
+         work like <div> but improve SEO & accessibility.
+       ========================================================= -->
+  <div>
+    <h3>Inside a &lt;div&gt; Container</h3>
+    <p>Containers group related elements together.</p>
+  </div>
+</body>
+</html>
