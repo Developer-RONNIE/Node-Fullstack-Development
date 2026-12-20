@@ -1,6 +1,6 @@
 # 02 — Setting Up the Environment
 
-- **TL;DR:** Installing VS Code, understanding files vs. folders and file extensions, creating `index.html`, understanding what a markup language is, generating the HTML boilerplate, and enabling Live Server.
+- **Summary:** Installing VS Code, understanding files vs. folders and file extensions, creating `index.html`, understanding what a markup language is, generating the HTML boilerplate, and enabling Live Server.
 
 ---
 

@@ -1,6 +1,6 @@
 # 01 — Introduction
 
-- **TL;DR:** Overview of web development's two phases (Frontend and Backend) and the core tools needed to start building with HTML, CSS, and JavaScript.
+- **Summary:** Overview of web development's two phases (Frontend and Backend) and the core tools needed to start building with HTML, CSS, and JavaScript.
 
 ---
 
