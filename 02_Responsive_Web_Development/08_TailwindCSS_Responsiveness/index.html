@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>08 — Tailwind CSS Responsiveness</title>
+  <!-- Tailwind CSS Play CDN (Content Delivery Network): generates CSS at runtime from utility classes, so no external style.css file is needed -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-zinc-950 text-white min-h-screen flex flex-col items-center justify-center p-6">
+  <!-- =========================================================
+       TAILWIND IS MOBILE-FIRST!
+       - Unprefixed classes apply to ALL screens (starting from mobile).
+       - `sm:`  >= 640px
+       - `md:`  >= 768px
+       - `lg:`  >= 1024px
+       - `xl:`  >= 1280px
+       Resize the browser to see both text size AND color change!
+       ========================================================= -->
+  <h1
+    class="font-bold whitespace-nowrap text-xl sm:text-3xl md:text-5xl lg:text-7xl
+           text-red-400 sm:text-purple-400 md:text-orange-400 lg:text-blue-400"
+  >
+    Responsive Tailwind Heading
+  </h1>
+
+  <p class="mt-4 text-zinc-400 text-sm sm:text-base text-center max-w-md">
+    Unprefixed classes target mobile first, then scale up with
+    <code>sm:</code>, <code>md:</code>, and <code>lg:</code>.
+  </p>
+</body>
+</html>
