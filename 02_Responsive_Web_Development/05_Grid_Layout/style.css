@@ -1,0 +1,55 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, sans-serif;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  background-color: #111;
+  color: #fff;
+}
+
+/* =========================================================
+   GRID CONTAINER
+   - `fr` (Fraction): divides available space proportionally.
+   - `grid-template-columns: 1fr 2fr 1fr`: 3 columns (middle is 2x wider).
+   - `grid-template-rows: 1fr 1fr`: 2 equal rows.
+   - `grid-auto-flow: row | column | dense`: controls auto-placement.
+   ========================================================= */
+.grid-parent {
+  height: 100%;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 12px;
+  padding: 16px;
+}
+
+.cell {
+  border: 2px solid #fff;
+  font-size: 24px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.c1 { background-color: crimson; }
+.c2 { background-color: lightseagreen; }
+.c3 { background-color: royalblue; }
+.c4 { background-color: goldenrod; }
+.c5 { background-color: purple; }
+
+/* Individual cell alignment inside its grid track */
+.c6 {
+  background-color: teal;
+  height: 100px;
+  width: 100px;
+  align-self: center;   /* Vertical alignment within its cell */
+  justify-self: center; /* Horizontal alignment within its cell */
+}
