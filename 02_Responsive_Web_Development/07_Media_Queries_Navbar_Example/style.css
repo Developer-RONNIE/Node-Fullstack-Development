@@ -1,0 +1,87 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: monospace;
+}
+
+body {
+  background-color: #111;
+  color: #fff;
+}
+
+/* =========================================================
+   DESKTOP NAVBAR
+   ========================================================= */
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 36px;
+  border-bottom: 1px solid #222;
+}
+
+.nav1,
+.nav2 {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.nav1 img {
+  height: 44px;
+  width: 44px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.nav1 h6 {
+  font-size: 17px;
+  font-weight: 500;
+}
+
+.nav2 h4 {
+  font-size: 16px;
+  font-weight: 400;
+  cursor: pointer;
+}
+
+/* Hide hamburger menu icon by default on desktop */
+.menu-icon {
+  display: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+main {
+  padding: 40px 36px;
+  color: #aaa;
+}
+
+/* =========================================================
+   MOBILE BREAKPOINT (<= 600px)
+   ========================================================= */
+@media (max-width: 600px) {
+  nav {
+    padding: 15px 18px;
+  }
+
+  .nav1 img {
+    height: 35px;
+    width: 35px;
+  }
+
+  .nav1 h6 {
+    font-size: 13px;
+  }
+
+  /* Hide full text links on small screens */
+  .nav2 h4 {
+    display: none;
+  }
+
+  /* Reveal hamburger icon */
+  .menu-icon {
+    display: block;
+  }
+}
