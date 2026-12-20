@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>05 — CSS Landing Page Project</title>
+  <!-- Google Font: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <!-- Remix Icon CDN -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Semantic <main> wrapper (better SEO than plain <div>) -->
+  <main>
+    <!-- Semantic <nav> with Flexbox space-between -->
+    <nav>
+      <h2>Das Grüne</h2>
+      <div class="nav-links">
+        <a href="#">About</a>
+        <a href="#">Projects</a>
+        <a href="#">Services</a>
+        <a href="#">Let's Talk</a>
+      </div>
+    </nav>
+
+    <!-- Hero Section split into two Flex rows -->
+    <section class="hero">
+      <div class="hero-row hero-text1">
+        <h1>Digitize</h1>
+        <div class="video-pill">
+          <div class="play-btn">
+            <i class="ri-play-fill"></i>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-row hero-text2">
+        <h1>Ideas</h1>
+        <p>
+          The art of visual communication, creatively impacting the world around
+          us — one good design at a time, design like you mean it!
+        </p>
+      </div>
+    </section>
+
+    <!-- Showcase Image with partial top border-radius + relative/absolute arrow badge -->
+    <div class="showcase-image">
+      <div class="arrow-badge">
+        <i class="ri-arrow-right-up-line"></i>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
