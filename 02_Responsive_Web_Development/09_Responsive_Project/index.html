@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>09 — Responsive Landing Page Project</title>
+  <!-- Google Fonts: Space Grotesk + Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap"
+    rel="stylesheet"
+  />
+  <!-- Remix Icon CDN -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Fixed Sticky Navbar -->
+  <nav>
+    <div class="nav1">
+      <img
+        src="https://images.unsplash.com/photo-1614850523459-c2f4c699c52e?w=100"
+        alt="Brand Logo"
+      />
+      <h4>Coding<br />School</h4>
+    </div>
+
+    <div class="nav2">
+      <h4>Home</h4>
+      <h4>Courses</h4>
+      <h4>Cohort</h4>
+      <h4>Request Callback</h4>
+      <h4><i class="ri-notification-3-line"></i></h4>
+    </div>
+
+    <!-- Mobile-only icon group -->
+    <div class="nav3">
+      <h4><i class="ri-phone-line"></i></h4>
+      <h4><i class="ri-notification-3-line"></i></h4>
+      <h4><i class="ri-menu-3-line"></i></h4>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Section 1: Two-Column Hero (Switches to column-reverse below 800px) -->
+    <section class="section1">
+      <div class="left">
+        <h1>2.0 Job Ready AI Powered Cohort: Complete Web Development + DSA + Gen-AI + Aptitude</h1>
+
+        <div class="tags">
+          <h4>MERN Stack</h4>
+          <h4>DSA with JS</h4>
+          <h4>AI Powered</h4>
+          <h4>Placement Focused</h4>
+          <h4>Aptitude &amp; Reasoning</h4>
+        </div>
+
+        <h3 class="price">
+          Price <span class="green">₹5999</span>
+          <span class="lgray">(+ GST)</span>
+        </h3>
+
+        <div class="cta">
+          <button>Buy Now</button>
+          <button>View Syllabus</button>
+        </div>
+      </div>
+
+      <div class="right">
+        <div class="right-in">
+          <div class="image">
+            <img
+              src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800"
+              alt="Cohort Preview"
+            />
+          </div>
+          <div class="image-bottom">
+            <h4>Language: <span class="green">Hinglish</span></h4>
+            <h4>Certificate: <span class="green">Yes</span></h4>
+            <h4>Schedule: <span class="green">Mon - Sat</span></h4>
+            <h4>Total Content: <span class="green">250+ Hours</span></h4>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: "Get Placed." with Blurred Bloom Background Layer -->
+    <section class="section2">
+      <div class="bloom-wrapper">
+        <h1 class="bloom-bg">Get Placed.</h1>
+        <h1 class="bloom-fg">Get Placed.</h1>
+      </div>
+      <h3>With Job Ready AI Powered Cohort</h3>
+    </section>
+  </main>
+</body>
+</html>
