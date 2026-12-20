@@ -1,0 +1,25 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, sans-serif;
+}
+
+body {
+  background-color: #111;
+  color: #fff;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+h1 {
+  padding: 18px 28px;
+  border: 2px solid #fff;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-bottom: 14px;
+  transition: 0.2s ease;
+}
