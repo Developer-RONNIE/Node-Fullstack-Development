@@ -1,0 +1,78 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, sans-serif;
+}
+
+body {
+  background-color: #111;
+  color: #fff;
+}
+
+/* =========================================================
+   1. FLEXBOX NAVBAR
+   - Applied to the PARENT (`.navbar` and `.nav-links`).
+   - `justify-content` controls the MAIN axis (horizontal by default).
+   - `align-items` controls the CROSS axis (vertical by default).
+   - `gap` adds clean spacing between flex children.
+   ========================================================= */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* Pushes brand left & links right */
+  padding: 16px 32px;
+  background-color: lightseagreen;
+  color: #111;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #111;
+  font-weight: 600;
+}
+
+/* =========================================================
+   2. FLEX-WRAP & FLEX-SHRINK
+   - `flex-wrap: wrap`: moves overflowing items onto the next row.
+   - `flex-wrap: nowrap` + `flex-shrink: 0`: prevents items from shrinking below their set width.
+   - `flex-direction: column`: swaps Main Axis (vertical) & Cross Axis (horizontal).
+   ========================================================= */
+h2 {
+  padding: 24px 32px 12px;
+  font-size: 20px;
+}
+
+.parent-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly; /* space-between | space-around | space-evenly */
+  align-items: center;
+  gap: 16px;
+  padding: 24px 32px;
+  border: 1px solid #333;
+  margin: 0 32px;
+}
+
+.box {
+  height: 140px;
+  width: 180px;
+  flex-shrink: 0; /* Prevents box from shrinking below 180px */
+  border: 2px solid #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
+
+.b1 { background-color: crimson; }
+.b2 { background-color: lightseagreen; }
+.b3 { background-color: royalblue; }
+.b4 { background-color: goldenrod; }
+.b5 { background-color: purple; }
