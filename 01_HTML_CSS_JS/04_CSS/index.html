@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>04 — CSS Fundamentals</title>
+  <!-- Link external CSS inside <head> -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- 1. Tag, ID (#), and Class (.) Selectors -->
+  <h1>CSS Fundamentals</h1>
+  <h2 id="unique-heading">Targeted by ID (#unique-heading)</h2>
+  <p class="highlight">Targeted by Class (.highlight)</p>
+  <p class="highlight">Another element sharing .highlight</p>
+
+  <!-- 2. Descendant Selector (h3 span) -->
+  <h3>Hello, I am <span>Highlighted</span> using Descendant Selector</h3>
+
+  <!-- 3. Box Model & Percentage Units (Parent -> Child) -->
+  <div id="parent-box">
+    <div id="child-box">50% of Parent</div>
+  </div>
+
+  <!-- 4. Interactive Button with Padding, Border, Border-Radius & :hover -->
+  <button class="btn">Hover Over Me</button>
+
+  <!-- 5. Position Absolute + Centering + Z-Index -->
+  <div class="stage">
+    <div class="layer-box box-one">Box 1 (z-index: 10)</div>
+    <div class="layer-box box-two">Box 2 (z-index: 9)</div>
+    <div class="centered-badge">Centered with translate(-50%, -50%)</div>
+  </div>
+
+  <!-- 6. Flexbox (display: flex on Parent) & Background Images -->
+  <div class="flex-parent">
+    <div class="flex-child card-1">Card 1</div>
+    <div class="flex-child card-2">Card 2</div>
+    <div class="flex-child card-3">Card 3</div>
+  </div>
+</body>
+</html>

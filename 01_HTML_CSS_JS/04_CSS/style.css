@@ -1,0 +1,179 @@
+/* =========================================================
+   1. CSS BOILERPLATE (Reset & Predictable Sizing)
+   ========================================================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  background-color: #111;
+  color: #fff;
+  padding: 24px;
+}
+
+/* =========================================================
+   2. SELECTORS & TEXT STYLING
+   - Tag selector: `h1`
+   - ID selector: `#unique-heading` (unique element)
+   - Class selector: `.highlight` (reusable across elements)
+   ========================================================= */
+h1 {
+  color: royalblue;
+  font-size: 42px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+#unique-heading {
+  background-color: crimson;
+  padding: 10px 16px;
+  margin-bottom: 10px;
+}
+
+.highlight {
+  background-color: #1e3a8a;
+  padding: 8px 14px;
+  margin-bottom: 8px;
+  font-style: italic;
+}
+
+/* Descendant Selector: targets <span> only inside <h3> */
+h3 span {
+  background-color: #fff;
+  color: #111;
+  padding: 2px 10px;
+  border-radius: 6px;
+}
+
+/* =========================================================
+   3. BOX MODEL & UNITS (px vs %)
+   - margin: space OUTSIDE the border
+   - padding: space INSIDE the border
+   - %: relative to the parent element's size
+   ========================================================= */
+#parent-box {
+  height: 160px;
+  width: 320px;
+  background-color: crimson;
+  margin: 24px 0;
+  padding: 16px;
+}
+
+#child-box {
+  height: 50%;
+  width: 50%;
+  background-color: royalblue;
+  padding: 8px;
+}
+
+/* =========================================================
+   4. BUTTONS, BORDERS & :hover STATE
+   ========================================================= */
+.btn {
+  padding: 12px 28px;
+  font-size: 16px;
+  font-weight: 600;
+  background-color: lightseagreen;
+  color: #fff;
+  border: 2px solid #fff;
+  border-radius: 50px; /* Pill / capsule shape */
+  cursor: pointer;
+  margin-bottom: 24px;
+}
+
+.btn:hover {
+  background-color: #000;
+  color: lightseagreen;
+}
+
+/* =========================================================
+   5. POSITION ABSOLUTE, CENTERING & Z-INDEX
+   - `position: relative` on `.stage` keeps absolute children inside it.
+   - Higher `z-index` sits on top along the Z-axis.
+   ========================================================= */
+.stage {
+  position: relative;
+  height: 220px;
+  background-color: #1e1e1e;
+  border: 1px solid #444;
+  margin-bottom: 24px;
+}
+
+.layer-box {
+  position: absolute;
+  height: 100px;
+  width: 140px;
+  padding: 10px;
+  border: 2px solid #fff;
+}
+
+.box-one {
+  top: 20px;
+  left: 20px;
+  background-color: crimson;
+  z-index: 10; /* Sits above box-two */
+}
+
+.box-two {
+  top: 50px;
+  left: 60px;
+  background-color: royalblue;
+  z-index: 9;
+}
+
+/* Classic 4-line centering trick */
+.centered-badge {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: #fff;
+  color: #111;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+  z-index: 20;
+}
+
+/* =========================================================
+   6. FLEXBOX (display: flex on PARENT) & BACKGROUND IMAGES
+   - `justify-content`: aligns along Main Axis (horizontal)
+   - `align-items`: aligns along Cross Axis (vertical)
+   ========================================================= */
+.flex-parent {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  height: 220px;
+  border: 1px solid #444;
+}
+
+.flex-child {
+  height: 150px;
+  width: 180px;
+  border: 2px solid #fff;
+  border-radius: 12px;
+  padding: 12px;
+  font-weight: 700;
+  background-size: cover;
+  background-position: center;
+}
+
+.card-1 {
+  background-image: url("https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=400");
+}
+
+.card-2 {
+  background-image: url("https://images.unsplash.com/photo-1542362567-b07e54358753?w=400");
+}
+
+.card-3 {
+  background-image: url("https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?w=400");
+}
