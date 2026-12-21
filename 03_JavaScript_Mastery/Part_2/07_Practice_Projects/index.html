@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>07 — Practice Projects (Search Filter &amp; Call Reminders)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>07 — Practice Projects</h1>
+
+    <!-- Project 1: Real-Time User Search Filter -->
+    <section class="card">
+      <h2>Project 1: Real-Time User Search Filter</h2>
+      <input type="text" id="search-input" placeholder="Search users by name or role..." />
+      <div id="user-grid" class="grid"></div>
+    </section>
+
+    <!-- Project 2: Call Reminder Notes App (Persisted in localStorage) -->
+    <section class="card">
+      <h2>Project 2: Call Reminder Notes</h2>
+      <form id="reminder-form" class="row">
+        <input type="text" id="reminder-name" placeholder="Contact name" required />
+        <input type="text" id="reminder-purpose" placeholder="Purpose (e.g., Project sync)" required />
+        <button type="submit">Add Reminder</button>
+      </form>
+      <ul id="reminder-list" class="list"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
