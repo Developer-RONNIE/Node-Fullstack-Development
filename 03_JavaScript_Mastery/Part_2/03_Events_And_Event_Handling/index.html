@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>03 — Events &amp; Event Handling</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>03 — Events &amp; Event Handling</h1>
+
+    <section class="card">
+      <h2>1. Live Input &amp; Key Display</h2>
+      <input type="text" id="live-input" placeholder="Type something..." />
+      <p id="input-preview">Typed text: <em>none</em></p>
+      <p id="key-preview">Last key pressed: <em>none</em></p>
+    </section>
+
+    <section class="card">
+      <h2>2. Event Bubbling vs stopPropagation</h2>
+      <div id="outer-box" class="box outer">
+        Outer Box
+        <div id="inner-box" class="box inner">
+          Inner Box (Click me)
+        </div>
+      </div>
+      <p id="bubble-log">Click a box to observe bubbling in action.</p>
+    </section>
+
+    <section class="card">
+      <h2>3. Event Delegation</h2>
+      <p>One listener on the <code>&lt;ul&gt;</code> toggles any clicked item:</p>
+      <ul id="task-list">
+        <li>Learn Event Listeners</li>
+        <li>Understand Event Bubbling</li>
+        <li>Practice Event Delegation</li>
+      </ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
