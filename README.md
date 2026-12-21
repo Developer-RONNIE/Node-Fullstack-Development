@@ -10,6 +10,8 @@ Each module pairs concise Markdown guides and 3-part cheatsheets with runnable `
 <details>
 <summary><strong>01 — HTML, CSS &amp; JavaScript</strong></summary>
 
+<blockquote>
+
 - **00_CHEATSHEET:** [cheatsheet_HTML_CSS_JS.md](./01_HTML_CSS_JS/00_CHEATSHEET/cheatsheet_HTML_CSS_JS.md)
 - **01_Introduction:** [introduction_HTML_CSS_JS.md](./01_HTML_CSS_JS/01_Introduction/introduction_HTML_CSS_JS.md)
 - **02_Setting_Up_Environment:** [setting_up_environment_HTML_CSS_JS.md](./01_HTML_CSS_JS/02_Setting_Up_Environment/setting_up_environment_HTML_CSS_JS.md)
@@ -21,10 +23,14 @@ Each module pairs concise Markdown guides and 3-part cheatsheets with runnable `
 - **08_JS_DataTypes_Loops_Functions:** [index.html](./01_HTML_CSS_JS/08_JS_DataTypes_Loops_Functions/index.html) | [script.js](./01_HTML_CSS_JS/08_JS_DataTypes_Loops_Functions/script.js)
 - **09_JS_Arrays_Objects_DOM:** [index.html](./01_HTML_CSS_JS/09_JS_Arrays_Objects_DOM/index.html) | [style.css](./01_HTML_CSS_JS/09_JS_Arrays_Objects_DOM/style.css) | [script.js](./01_HTML_CSS_JS/09_JS_Arrays_Objects_DOM/script.js)
 
+</blockquote>
+
 </details>
 
 <details>
 <summary><strong>02 — Responsive Web Development</strong></summary>
+
+<blockquote>
 
 - **00_CHEATSHEET:** [cheatsheet_Responsive_Web_Development.md](./02_Responsive_Web_Development/00_CHEATSHEET/cheatsheet_Responsive_Web_Development.md)
 - **01_Introduction:** [introduction_Responsive_Web_Development.md](./02_Responsive_Web_Development/01_Introduction/introduction_Responsive_Web_Development.md)
@@ -36,6 +42,8 @@ Each module pairs concise Markdown guides and 3-part cheatsheets with runnable `
 - **07_Media_Queries_Navbar_Example:** [index.html](./02_Responsive_Web_Development/07_Media_Queries_Navbar_Example/index.html) | [style.css](./02_Responsive_Web_Development/07_Media_Queries_Navbar_Example/style.css)
 - **08_TailwindCSS_Responsiveness:** [index.html](./02_Responsive_Web_Development/08_TailwindCSS_Responsiveness/index.html)
 - **09_Responsive_Project:** [index.html](./02_Responsive_Web_Development/09_Responsive_Project/index.html) | [style.css](./02_Responsive_Web_Development/09_Responsive_Project/style.css)
+
+</blockquote>
 
 </details>
 
