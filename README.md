@@ -38,3 +38,48 @@ Each module pairs concise Markdown guides and 3-part cheatsheets with runnable `
 - **09_Responsive_Project:** [index.html](./02_Responsive_Web_Development/09_Responsive_Project/index.html) | [style.css](./02_Responsive_Web_Development/09_Responsive_Project/style.css)
 
 </details>
+
+<details>
+<summary><strong>03 — JavaScript Mastery</strong></summary>
+
+#### Part 1 — JavaScript Basics
+- **00_CHEATSHEET:** [cheatsheet_JS_Mastery_Part_1.md](./03_JavaScript_Mastery/Part_1/00_CHEATSHEET/cheatsheet_JS_Mastery_Part_1.md)
+- **01_Introduction:** [introduction_JS_Mastery_Part_1.md](./03_JavaScript_Mastery/Part_1/01_Introduction/introduction_JS_Mastery_Part_1.md)
+- **02_Prerequisite_and_Setup:** [prerequisite_and_setup_JS_Mastery_Part_1.md](./03_JavaScript_Mastery/Part_1/02_Prerequisite_and_Setup/prerequisite_and_setup_JS_Mastery_Part_1.md) | [index.html](./03_JavaScript_Mastery/Part_1/02_Prerequisite_and_Setup/index.html) | [script.js](./03_JavaScript_Mastery/Part_1/02_Prerequisite_and_Setup/script.js)
+- **03_Variables_And_Declaration:** [index.html](./03_JavaScript_Mastery/Part_1/03_Variables_And_Declaration/index.html) | [script.js](./03_JavaScript_Mastery/Part_1/03_Variables_And_Declaration/script.js)
+- **04_Data_Types_And_Type_System:** [index.html](./03_JavaScript_Mastery/Part_1/04_Data_Types_And_Type_System/index.html) | [script.js](./03_JavaScript_Mastery/Part_1/04_Data_Types_And_Type_System/script.js)
+- **05_Operators:** [index.html](./03_JavaScript_Mastery/Part_1/05_Operators/index.html) | [script.js](./03_JavaScript_Mastery/Part_1/05_Operators/script.js)
+- **06_Control_Flow:** [index.html](./03_JavaScript_Mastery/Part_1/06_Control_Flow/index.html) | [script.js](./03_JavaScript_Mastery/Part_1/06_Control_Flow/script.js)
+- **07_Loops:** [index.html](./03_JavaScript_Mastery/Part_1/07_Loops/index.html) | [script.js](./03_JavaScript_Mastery/Part_1/07_Loops/script.js)
+- **08_Functions:** [index.html](./03_JavaScript_Mastery/Part_1/08_Functions/index.html) | [script.js](./03_JavaScript_Mastery/Part_1/08_Functions/script.js)
+- **09_Arrays:** [index.html](./03_JavaScript_Mastery/Part_1/09_Arrays/index.html) | [script.js](./03_JavaScript_Mastery/Part_1/09_Arrays/script.js)
+- **10_Objects:** [index.html](./03_JavaScript_Mastery/Part_1/10_Objects/index.html) | [script.js](./03_JavaScript_Mastery/Part_1/10_Objects/script.js)
+
+#### Part 2 — DOM, Events, Forms, Timers &amp; Storage
+- **00_CHEATSHEET:** [cheatsheet_JS_Mastery_Part_2.md](./03_JavaScript_Mastery/Part_2/00_CHEATSHEET/cheatsheet_JS_Mastery_Part_2.md)
+- **01_Introduction:** [introduction_JS_Mastery_Part_2.md](./03_JavaScript_Mastery/Part_2/01_Introduction/introduction_JS_Mastery_Part_2.md)
+- **02_The_DOM:** [index.html](./03_JavaScript_Mastery/Part_2/02_The_DOM/index.html) | [style.css](./03_JavaScript_Mastery/Part_2/02_The_DOM/style.css) | [script.js](./03_JavaScript_Mastery/Part_2/02_The_DOM/script.js)
+- **03_Events_And_Event_Handling:** [index.html](./03_JavaScript_Mastery/Part_2/03_Events_And_Event_Handling/index.html) | [style.css](./03_JavaScript_Mastery/Part_2/03_Events_And_Event_Handling/style.css) | [script.js](./03_JavaScript_Mastery/Part_2/03_Events_And_Event_Handling/script.js)
+- **04_Forms_And_Form_Validation:** [index.html](./03_JavaScript_Mastery/Part_2/04_Forms_And_Form_Validation/index.html) | [style.css](./03_JavaScript_Mastery/Part_2/04_Forms_And_Form_Validation/style.css) | [script.js](./03_JavaScript_Mastery/Part_2/04_Forms_And_Form_Validation/script.js)
+- **05_Timers_And_Intervals:** [index.html](./03_JavaScript_Mastery/Part_2/05_Timers_And_Intervals/index.html) | [style.css](./03_JavaScript_Mastery/Part_2/05_Timers_And_Intervals/style.css) | [script.js](./03_JavaScript_Mastery/Part_2/05_Timers_And_Intervals/script.js)
+- **06_Storage_And_Cookies:** [index.html](./03_JavaScript_Mastery/Part_2/06_Storage_And_Cookies/index.html) | [style.css](./03_JavaScript_Mastery/Part_2/06_Storage_And_Cookies/style.css) | [script.js](./03_JavaScript_Mastery/Part_2/06_Storage_And_Cookies/script.js)
+- **07_Practice_Projects:** [index.html](./03_JavaScript_Mastery/Part_2/07_Practice_Projects/index.html) | [style.css](./03_JavaScript_Mastery/Part_2/07_Practice_Projects/style.css) | [script.js](./03_JavaScript_Mastery/Part_2/07_Practice_Projects/script.js)
+
+#### Part 3 — Scope, `this`, OOP, Async &amp; Fetch API
+- **00_CHEATSHEET:** [cheatsheet_JS_Mastery_Part_3.md](./03_JavaScript_Mastery/Part_3/00_CHEATSHEET/cheatsheet_JS_Mastery_Part_3.md)
+- **01_Introduction:** [introduction_JS_Mastery_Part_3.md](./03_JavaScript_Mastery/Part_3/01_Introduction/introduction_JS_Mastery_Part_3.md)
+- **02_Scope_Execution_Context_Closures:** [index.html](./03_JavaScript_Mastery/Part_3/02_Scope_Execution_Context_Closures/index.html) | [style.css](./03_JavaScript_Mastery/Part_3/02_Scope_Execution_Context_Closures/style.css) | [script.js](./03_JavaScript_Mastery/Part_3/02_Scope_Execution_Context_Closures/script.js)
+- **03_This_Keyword:** [index.html](./03_JavaScript_Mastery/Part_3/03_This_Keyword/index.html) | [style.css](./03_JavaScript_Mastery/Part_3/03_This_Keyword/style.css) | [script.js](./03_JavaScript_Mastery/Part_3/03_This_Keyword/script.js)
+- **04_Object_Oriented_JS:** [index.html](./03_JavaScript_Mastery/Part_3/04_Object_Oriented_JS/index.html) | [script.js](./03_JavaScript_Mastery/Part_3/04_Object_Oriented_JS/script.js)
+- **05_Callbacks_Promises_Async_Await:** [index.html](./03_JavaScript_Mastery/Part_3/05_Callbacks_Promises_Async_Await/index.html) | [script.js](./03_JavaScript_Mastery/Part_3/05_Callbacks_Promises_Async_Await/script.js)
+- **06_Fetch_API_and_HTTP_Basics:** [index.html](./03_JavaScript_Mastery/Part_3/06_Fetch_API_and_HTTP_Basics/index.html) | [style.css](./03_JavaScript_Mastery/Part_3/06_Fetch_API_and_HTTP_Basics/style.css) | [script.js](./03_JavaScript_Mastery/Part_3/06_Fetch_API_and_HTTP_Basics/script.js)
+
+#### Part 4 — Design Patterns, Performance &amp; Interview Prep
+- **00_CHEATSHEET:** [cheatsheet_JS_Mastery_Part_4.md](./03_JavaScript_Mastery/Part_4/00_CHEATSHEET/cheatsheet_JS_Mastery_Part_4.md)
+- **01_Introduction:** [introduction_JS_Mastery_Part_4.md](./03_JavaScript_Mastery/Part_4/01_Introduction/introduction_JS_Mastery_Part_4.md)
+- **02_Design_Patterns:** [index.html](./03_JavaScript_Mastery/Part_4/02_Design_Patterns/index.html) | [script.js](./03_JavaScript_Mastery/Part_4/02_Design_Patterns/script.js)
+- **03_Performance_Optimization:** [index.html](./03_JavaScript_Mastery/Part_4/03_Performance_Optimization/index.html) | [style.css](./03_JavaScript_Mastery/Part_4/03_Performance_Optimization/style.css) | [script.js](./03_JavaScript_Mastery/Part_4/03_Performance_Optimization/script.js) | [heavyModule.js](./03_JavaScript_Mastery/Part_4/03_Performance_Optimization/heavyModule.js)
+- **04_Architecture_and_Browser_Internals:** [index.html](./03_JavaScript_Mastery/Part_4/04_Architecture_and_Browser_Internals/index.html) | [script.js](./03_JavaScript_Mastery/Part_4/04_Architecture_and_Browser_Internals/script.js)
+- **05_Interview_Prep_and_Web_Vitals:** [interview_prep_and_web_vitals_JS_Mastery_Part_4.md](./03_JavaScript_Mastery/Part_4/05_Interview_Prep_and_Web_Vitals/interview_prep_and_web_vitals_JS_Mastery_Part_4.md)
+
+</details>
