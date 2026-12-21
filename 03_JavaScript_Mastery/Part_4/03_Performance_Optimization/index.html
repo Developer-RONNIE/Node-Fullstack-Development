@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>03 — Performance Optimization</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>03 — Performance Optimization</h1>
+
+    <section class="card">
+      <h2>1. Debounced Search Input</h2>
+      <input type="text" id="debounce-input" placeholder="Type quickly — runs 500ms after you pause..." />
+      <p id="debounce-status">Waiting for input...</p>
+    </section>
+
+    <section class="card">
+      <h2>2. Code Splitting (Dynamic <code>import()</code>)</h2>
+      <button id="load-heavy-btn">Load Heavy Feature On Demand</button>
+      <p id="module-status">Module not loaded yet.</p>
+    </section>
+
+    <section class="card">
+      <h2>3. DocumentFragment (Single Reflow)</h2>
+      <button id="render-list-btn">Render 50 Items Efficiently</button>
+      <ul id="fast-list"></ul>
+    </section>
+
+    <section class="card">
+      <h2>4. Lazy-Loaded Image (<code>IntersectionObserver</code>)</h2>
+      <p>Scroll down if needed — image loads when it enters the viewport:</p>
+      <div class="spacer"></div>
+      <img
+        class="lazy-img"
+        data-src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=600"
+        alt="Lazy loaded hardware"
+      />
+    </section>
+  </main>
+
+  <!-- type="module" enables dynamic import() -->
+  <script type="module" src="script.js"></script>
+</body>
+</html>
