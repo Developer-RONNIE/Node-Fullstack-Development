@@ -109,3 +109,44 @@ Each module pairs concise Markdown guides and 3-part cheatsheets with runnable `
 </blockquote>
 
 </details>
+
+<details>
+<summary><strong>04 — React</strong></summary>
+
+<blockquote>
+<details>
+<summary><strong>Part 1 — Basics</strong></summary>
+
+- **00_CHEATSHEET:** [cheatsheet_React_Part_1_Basics.md](./04_React/Part_1_Basics/00_CHEATSHEET/cheatsheet_React_Part_1_Basics.md)
+- **01_Introduction:** [introduction_React_Part_1_Basics.md](./04_React/Part_1_Basics/01_Introduction/introduction_React_Part_1_Basics.md)
+- **02_React_Overview:** [react_overview_React_Part_1_Basics.md](./04_React/Part_1_Basics/02_React_Overview/react_overview_React_Part_1_Basics.md)
+- **03_Import_and_Export:** [index.html](./04_React/Part_1_Basics/03_Import_and_Export/index.html) | [mathUtils.js](./04_React/Part_1_Basics/03_Import_and_Export/mathUtils.js) | [app.js](./04_React/Part_1_Basics/03_Import_and_Export/app.js)
+- **04_Real_DOM_vs_Virtual_DOM:** [real_dom_vs_virtual_dom_React_Part_1_Basics.md](./04_React/Part_1_Basics/04_Real_DOM_vs_Virtual_DOM/real_dom_vs_virtual_dom_React_Part_1_Basics.md)
+- **05_Setting_Up_React_with_Vite:** [setting_up_react_with_vite_React_Part_1_Basics.md](./04_React/Part_1_Basics/05_Setting_Up_React_with_Vite/setting_up_react_with_vite_React_Part_1_Basics.md)
+- **06_Components_Explained:** [App.jsx](./04_React/Part_1_Basics/06_Components_Explained/App.jsx) | [Navbar.jsx](./04_React/Part_1_Basics/06_Components_Explained/components/Navbar.jsx) | [Card.jsx](./04_React/Part_1_Basics/06_Components_Explained/components/Card.jsx)
+- **07_Understanding_Props:** [App.jsx](./04_React/Part_1_Basics/07_Understanding_Props/App.jsx) | [UserCard.jsx](./04_React/Part_1_Basics/07_Understanding_Props/components/UserCard.jsx)
+- **08_Mini_Projects_Using_Props:** [App.jsx](./04_React/Part_1_Basics/08_Mini_Projects_Using_Props/App.jsx) | [JobCard.jsx](./04_React/Part_1_Basics/08_Mini_Projects_Using_Props/components/JobCard.jsx) | [jobs.js](./04_React/Part_1_Basics/08_Mini_Projects_Using_Props/data/jobs.js)
+- **09_Styling_with_CSS:** [App.jsx](./04_React/Part_1_Basics/09_Styling_with_CSS/App.jsx) | [Button.jsx](./04_React/Part_1_Basics/09_Styling_with_CSS/components/Button.jsx) | [Button.module.css](./04_React/Part_1_Basics/09_Styling_with_CSS/components/Button.module.css)
+- **10_Intro_to_Tailwind_CSS:** [index.html](./04_React/Part_1_Basics/10_Intro_to_Tailwind_CSS/index.html) | [App.jsx](./04_React/Part_1_Basics/10_Intro_to_Tailwind_CSS/App.jsx)
+- **11_UI_Design_Project:** [App.jsx](./04_React/Part_1_Basics/11_UI_Design_Project/App.jsx) | [Navbar.jsx](./04_React/Part_1_Basics/11_UI_Design_Project/components/Navbar.jsx) | [HeroSection.jsx](./04_React/Part_1_Basics/11_UI_Design_Project/components/HeroSection.jsx) | [FeatureCard.jsx](./04_React/Part_1_Basics/11_UI_Design_Project/components/FeatureCard.jsx)
+- **12_Working_with_Functions:** [App.jsx](./04_React/Part_1_Basics/12_Working_with_Functions/App.jsx)
+- **13_Understanding_Hooks:** [App.jsx](./04_React/Part_1_Basics/13_Understanding_Hooks/App.jsx)
+- **14_Advanced_State_Management:** [App.jsx](./04_React/Part_1_Basics/14_Advanced_State_Management/App.jsx)
+- **15_Form_Handling_in_React:** [App.jsx](./04_React/Part_1_Basics/15_Form_Handling_in_React/App.jsx)
+- **16_Two_Way_Data_Binding:** [App.jsx](./04_React/Part_1_Basics/16_Two_Way_Data_Binding/App.jsx)
+- **17_Notes_App_Project:** [App.jsx](./04_React/Part_1_Basics/17_Notes_App_Project/App.jsx)
+- **18_Using_LocalStorage:** [App.jsx](./04_React/Part_1_Basics/18_Using_LocalStorage/App.jsx)
+- **19_API_Calls_in_React:** [App.jsx](./04_React/Part_1_Basics/19_API_Calls_in_React/App.jsx)
+- **20_useEffect_Hook_Explained:** [App.jsx](./04_React/Part_1_Basics/20_useEffect_Hook_Explained/App.jsx)
+- **21_Gallery_Project:** [App.jsx](./04_React/Part_1_Basics/21_Gallery_Project/App.jsx) | [PhotoCard.jsx](./04_React/Part_1_Basics/21_Gallery_Project/components/PhotoCard.jsx)
+- **22_React_Router_DOM_Basics:** [main.jsx](./04_React/Part_1_Basics/22_React_Router_DOM_Basics/main.jsx) | [App.jsx](./04_React/Part_1_Basics/22_React_Router_DOM_Basics/App.jsx) | [Navbar.jsx](./04_React/Part_1_Basics/22_React_Router_DOM_Basics/components/Navbar.jsx) | [Home.jsx](./04_React/Part_1_Basics/22_React_Router_DOM_Basics/pages/Home.jsx) | [About.jsx](./04_React/Part_1_Basics/22_React_Router_DOM_Basics/pages/About.jsx)
+- **23_Advanced_Routing:** [App.jsx](./04_React/Part_1_Basics/23_Advanced_Routing/App.jsx) | [ProductDetail.jsx](./04_React/Part_1_Basics/23_Advanced_Routing/pages/ProductDetail.jsx) | [NotFound.jsx](./04_React/Part_1_Basics/23_Advanced_Routing/pages/NotFound.jsx)
+- **24_Bonus_Concepts:** [App.jsx](./04_React/Part_1_Basics/24_Bonus_Concepts/App.jsx) | [ThemeButton.jsx](./04_React/Part_1_Basics/24_Bonus_Concepts/components/ThemeButton.jsx)
+- **25_Context_API_Introduction:** [context_api_introduction_React_Part_1_Basics.md](./04_React/Part_1_Basics/25_Context_API_Introduction/context_api_introduction_React_Part_1_Basics.md)
+- **26_Children_as_Props:** [App.jsx](./04_React/Part_1_Basics/26_Children_as_Props/App.jsx) | [CardWrapper.jsx](./04_React/Part_1_Basics/26_Children_as_Props/components/CardWrapper.jsx)
+- **27_Context_API_in_Action:** [ThemeContext.jsx](./04_React/Part_1_Basics/27_Context_API_in_Action/context/ThemeContext.jsx) | [ThemeToggle.jsx](./04_React/Part_1_Basics/27_Context_API_in_Action/components/ThemeToggle.jsx) | [App.jsx](./04_React/Part_1_Basics/27_Context_API_in_Action/App.jsx)
+
+</details>
+</blockquote>
+
+</details>
