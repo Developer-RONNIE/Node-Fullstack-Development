@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>10 — Intro to Tailwind CSS in React</title>
+  <!--
+    Tailwind CSS Play CDN (Content Delivery Network):
+    Generates utility CSS at runtime in the browser for quick prototyping,
+    so no separate style.css file is required here.
+    In production Vite React apps, install `@tailwindcss/vite` via npm instead.
+  -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen flex items-center justify-center p-6">
+  <div class="max-w-md bg-slate-900 border border-slate-800 rounded-xl p-6 space-y-3">
+    <h1 class="text-2xl font-bold text-sky-400">Tailwind CSS Utility Classes</h1>
+    <p class="text-slate-300 text-sm">
+      In React JSX, use <code>className</code> instead of <code>class</code> to apply Tailwind utilities.
+    </p>
+  </div>
+</body>
+</html>
