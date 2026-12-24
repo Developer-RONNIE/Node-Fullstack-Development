@@ -147,6 +147,19 @@ Each module pairs concise Markdown guides and 3-part cheatsheets with runnable `
 - **27_Context_API_in_Action:** [ThemeContext.jsx](./04_React/Part_1_Basics/27_Context_API_in_Action/context/ThemeContext.jsx) | [ThemeToggle.jsx](./04_React/Part_1_Basics/27_Context_API_in_Action/components/ThemeToggle.jsx) | [App.jsx](./04_React/Part_1_Basics/27_Context_API_in_Action/App.jsx)
 
 </details>
+
+<details>
+<summary><strong>Part 2 — Redux Toolkit</strong></summary>
+
+- **00_CHEATSHEET:** [cheatsheet_React_Part_2_Redux_Toolkit.md](./04_React/Part_2_Redux_Toolkit/00_CHEATSHEET/cheatsheet_React_Part_2_Redux_Toolkit.md)
+- **01_Introduction:** [introduction_React_Part_2_Redux_Toolkit.md](./04_React/Part_2_Redux_Toolkit/01_Introduction/introduction_React_Part_2_Redux_Toolkit.md)
+- **02_Need_of_Redux:** [need_of_redux_React_Part_2_Redux_Toolkit.md](./04_React/Part_2_Redux_Toolkit/02_Need_of_Redux/need_of_redux_React_Part_2_Redux_Toolkit.md)
+- **03_Redux_Architecture:** [redux_architecture_React_Part_2_Redux_Toolkit.md](./04_React/Part_2_Redux_Toolkit/03_Redux_Architecture/redux_architecture_React_Part_2_Redux_Toolkit.md)
+- **04_Writing_Redux_Code:** [counterSlice.js](./04_React/Part_2_Redux_Toolkit/04_Writing_Redux_Code/redux/features/counterSlice.js) | [store.js](./04_React/Part_2_Redux_Toolkit/04_Writing_Redux_Code/redux/store.js) | [main.jsx](./04_React/Part_2_Redux_Toolkit/04_Writing_Redux_Code/main.jsx) | [App.jsx](./04_React/Part_2_Redux_Toolkit/04_Writing_Redux_Code/App.jsx)
+- **05_Project_Introduction:** [project_introduction_React_Part_2_Redux_Toolkit.md](./04_React/Part_2_Redux_Toolkit/05_Project_Introduction/project_introduction_React_Part_2_Redux_Toolkit.md)
+- **06_Building_the_Project:** [.env.example](./04_React/Part_2_Redux_Toolkit/06_Building_the_Project/.env.example) | [mediaApi.js](./04_React/Part_2_Redux_Toolkit/06_Building_the_Project/src/api/mediaApi.js) | [store.js](./04_React/Part_2_Redux_Toolkit/06_Building_the_Project/src/redux/store.js) | [searchSlice.js](./04_React/Part_2_Redux_Toolkit/06_Building_the_Project/src/redux/features/searchSlice.js) | [collectionSlice.js](./04_React/Part_2_Redux_Toolkit/06_Building_the_Project/src/redux/features/collectionSlice.js) | [App.jsx](./04_React/Part_2_Redux_Toolkit/06_Building_the_Project/src/App.jsx)
+
+</details>
 </blockquote>
 
 </details>
