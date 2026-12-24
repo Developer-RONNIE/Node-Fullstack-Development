@@ -1,0 +1,13 @@
+{
+  "name": "02-basic-server-folder-structure",
+  "version": "1.0.0",
+  "description": "Basic Express server and modular src/ folder structure",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "npx nodemon server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
