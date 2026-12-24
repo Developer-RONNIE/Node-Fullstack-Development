@@ -21,6 +21,9 @@ Each module pairs concise Markdown guides and 3-part cheatsheets with runnable `
 - **04 — React (Part 1 — Basics):** [cheatsheet_React_Part_1_Basics.md](./04_React/Part_1_Basics/00_CHEATSHEET/cheatsheet_React_Part_1_Basics.md)
 - **04 — React (Part 2 — Redux Toolkit):** [cheatsheet_React_Part_2_Redux_Toolkit.md](./04_React/Part_2_Redux_Toolkit/00_CHEATSHEET/cheatsheet_React_Part_2_Redux_Toolkit.md)
 - **05 — TypeScript:** [cheatsheet_TypeScript.md](./05_TypeScript/00_CHEATSHEET/cheatsheet_TypeScript.md)
+- **06 — Backend (Part 1 — Node, Express &amp; MongoDB):** [cheatsheet_Backend_Part_1.md](./06_Backend/Part_1_Node_Express_MongoDB/00_CHEATSHEET/cheatsheet_Backend_Part_1.md)
+- **06 — Backend (Part 2 — Banking Ledger System):** [cheatsheet_Backend_Part_2.md](./06_Backend/Part_2_Banking_Ledger_System/00_CHEATSHEET/cheatsheet_Backend_Part_2.md)
+- **06 — Backend (Part 3 — Auth, JWT, Refresh &amp; OTP):** [cheatsheet_Backend_Part_3.md](./06_Backend/Part_3_Auth_JWT_Refresh_OTP/00_CHEATSHEET/cheatsheet_Backend_Part_3.md)
 
 </blockquote>
 
@@ -203,6 +206,70 @@ Each module pairs concise Markdown guides and 3-part cheatsheets with runnable `
 - **12_Modules:** [tsconfig.json](./05_TypeScript/12_Modules/tsconfig.json) | [payment.ts](./05_TypeScript/12_Modules/payment.ts) | [app.ts](./05_TypeScript/12_Modules/app.ts)
 - **13_Type_Assertions_and_Casting:** [tsconfig.json](./05_TypeScript/13_Type_Assertions_and_Casting/tsconfig.json) | [app.ts](./05_TypeScript/13_Type_Assertions_and_Casting/app.ts)
 - **14_Type_Guards_and_Narrowing:** [tsconfig.json](./05_TypeScript/14_Type_Guards_and_Narrowing/tsconfig.json) | [app.ts](./05_TypeScript/14_Type_Guards_and_Narrowing/app.ts)
+
+</blockquote>
+
+</details>
+
+<details>
+<summary><strong>06 — Backend</strong></summary>
+
+<blockquote>
+
+<details>
+<summary>Part 1 — Node.js, Express, MongoDB, JWT, Uploads &amp; Testing</summary>
+
+<blockquote>
+
+- **00_CHEATSHEET:** [cheatsheet_Backend_Part_1.md](./06_Backend/Part_1_Node_Express_MongoDB/00_CHEATSHEET/cheatsheet_Backend_Part_1.md)
+- **01_Introduction:** [introduction_Backend_Part_1.md](./06_Backend/Part_1_Node_Express_MongoDB/01_Introduction/introduction_Backend_Part_1.md)
+- **02_Node_Express_and_REST_APIs:** [node_express_rest_Backend_Part_1.md](./06_Backend/Part_1_Node_Express_MongoDB/02_Node_Express_and_REST_APIs/node_express_rest_Backend_Part_1.md) | [server.js](./06_Backend/Part_1_Node_Express_MongoDB/02_Node_Express_and_REST_APIs/server.js) | [app.js](./06_Backend/Part_1_Node_Express_MongoDB/02_Node_Express_and_REST_APIs/src/app.js)
+- **03_MongoDB_Atlas_Compass_and_Mongoose:** [mongodb_mongoose_Backend_Part_1.md](./06_Backend/Part_1_Node_Express_MongoDB/03_MongoDB_Atlas_Compass_and_Mongoose/mongodb_mongoose_Backend_Part_1.md) | [db.js](./06_Backend/Part_1_Node_Express_MongoDB/03_MongoDB_Atlas_Compass_and_Mongoose/src/db/db.js) | [note.model.js](./06_Backend/Part_1_Node_Express_MongoDB/03_MongoDB_Atlas_Compass_and_Mongoose/src/models/note.model.js)
+- **04_Multer_ImageKit_and_Posts_App:** [cloud_storage_uploads_Backend_Part_1.md](./06_Backend/Part_1_Node_Express_MongoDB/04_Multer_ImageKit_and_Posts_App/cloud_storage_uploads_Backend_Part_1.md) | [storage.service.js](./06_Backend/Part_1_Node_Express_MongoDB/04_Multer_ImageKit_and_Posts_App/src/services/storage.service.js) | [app.js](./06_Backend/Part_1_Node_Express_MongoDB/04_Multer_ImageKit_and_Posts_App/src/app.js)
+- **05_Authentication_JWT_and_Cookies:** [auth_jwt_cookies_Backend_Part_1.md](./06_Backend/Part_1_Node_Express_MongoDB/05_Authentication_JWT_and_Cookies/auth_jwt_cookies_Backend_Part_1.md) | [auth.controller.js](./06_Backend/Part_1_Node_Express_MongoDB/05_Authentication_JWT_and_Cookies/src/controllers/auth.controller.js) | [post.routes.js](./06_Backend/Part_1_Node_Express_MongoDB/05_Authentication_JWT_and_Cookies/src/routes/post.routes.js)
+- **06_Spotify_Music_Streaming_Project:** [spotify_architecture_Backend_Part_1.md](./06_Backend/Part_1_Node_Express_MongoDB/06_Spotify_Music_Streaming_Project/spotify_architecture_Backend_Part_1.md) | [auth.middleware.js](./06_Backend/Part_1_Node_Express_MongoDB/06_Spotify_Music_Streaming_Project/src/middlewares/auth.middleware.js) | [music.controller.js](./06_Backend/Part_1_Node_Express_MongoDB/06_Spotify_Music_Streaming_Project/src/controllers/music.controller.js)
+- **07_Testing_Jest_Supertest_and_Validation:** [jest_supertest_validation_Backend_Part_1.md](./06_Backend/Part_1_Node_Express_MongoDB/07_Testing_Jest_Supertest_and_Validation/jest_supertest_validation_Backend_Part_1.md) | [validator.middleware.js](./06_Backend/Part_1_Node_Express_MongoDB/07_Testing_Jest_Supertest_and_Validation/src/middlewares/validator.middleware.js) | [_app.test.js](./06_Backend/Part_1_Node_Express_MongoDB/07_Testing_Jest_Supertest_and_Validation/src/test/_app.test.js)
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>Part 2 — Production Banking Ledger System</summary>
+
+<blockquote>
+
+- **00_CHEATSHEET:** [cheatsheet_Backend_Part_2.md](./06_Backend/Part_2_Banking_Ledger_System/00_CHEATSHEET/cheatsheet_Backend_Part_2.md)
+- **01_Introduction:** [introduction_Backend_Part_2.md](./06_Backend/Part_2_Banking_Ledger_System/01_Introduction/introduction_Backend_Part_2.md)
+- **02_Basic_Server_and_Folder_Structure:** [server.js](./06_Backend/Part_2_Banking_Ledger_System/02_Basic_Server_and_Folder_Structure/server.js) | [app.js](./06_Backend/Part_2_Banking_Ledger_System/02_Basic_Server_and_Folder_Structure/src/app.js)
+- **03_Database_Atlas_Compass_and_Dotenv:** [database_setup_Backend_Part_2.md](./06_Backend/Part_2_Banking_Ledger_System/03_Database_Atlas_Compass_and_Dotenv/database_setup_Backend_Part_2.md) | [db.js](./06_Backend/Part_2_Banking_Ledger_System/03_Database_Atlas_Compass_and_Dotenv/src/config/db.js)
+- **04_User_Schema_Regex_and_Bcrypt:** [user.model.js](./06_Backend/Part_2_Banking_Ledger_System/04_User_Schema_Regex_and_Bcrypt/src/models/user.model.js)
+- **05_Auth_Routes_Controllers_JWT_and_Cookies:** [auth.controller.js](./06_Backend/Part_2_Banking_Ledger_System/05_Auth_Routes_Controllers_JWT_and_Cookies/src/controllers/auth.controller.js) | [auth.routes.js](./06_Backend/Part_2_Banking_Ledger_System/05_Auth_Routes_Controllers_JWT_and_Cookies/src/routes/auth.routes.js)
+- **06_Nodemailer_Email_Service:** [email.service.js](./06_Backend/Part_2_Banking_Ledger_System/06_Nodemailer_Email_Service/src/services/email.service.js)
+- **07_Account_Model_Routes_and_Auth_Middleware:** [account.model.js](./06_Backend/Part_2_Banking_Ledger_System/07_Account_Model_Routes_and_Auth_Middleware/src/models/account.model.js) | [auth.middleware.js](./06_Backend/Part_2_Banking_Ledger_System/07_Account_Model_Routes_and_Auth_Middleware/src/middleware/auth.middleware.js) | [account.controller.js](./06_Backend/Part_2_Banking_Ledger_System/07_Account_Model_Routes_and_Auth_Middleware/src/controllers/account.controller.js)
+- **08_Banking_Ledger_and_Transaction_System:** [banking_ledger_architecture_Backend_Part_2.md](./06_Backend/Part_2_Banking_Ledger_System/08_Banking_Ledger_and_Transaction_System/banking_ledger_architecture_Backend_Part_2.md) | [transaction.model.js](./06_Backend/Part_2_Banking_Ledger_System/08_Banking_Ledger_and_Transaction_System/src/models/transaction.model.js) | [ledger.model.js](./06_Backend/Part_2_Banking_Ledger_System/08_Banking_Ledger_and_Transaction_System/src/models/ledger.model.js) | [transaction.controller.js](./06_Backend/Part_2_Banking_Ledger_System/08_Banking_Ledger_and_Transaction_System/src/controllers/transaction.controller.js)
+- **09_Token_Blacklisting_Logout_and_Deployment:** [token_blacklisting_deployment_Backend_Part_2.md](./06_Backend/Part_2_Banking_Ledger_System/09_Token_Blacklisting_Logout_and_Deployment/token_blacklisting_deployment_Backend_Part_2.md) | [blackList.model.js](./06_Backend/Part_2_Banking_Ledger_System/09_Token_Blacklisting_Logout_and_Deployment/src/models/blackList.model.js)
+
+</blockquote>
+
+</details>
+
+<details>
+<summary>Part 3 — Authentication, Access/Refresh Tokens, Sessions &amp; OTP</summary>
+
+<blockquote>
+
+- **00_CHEATSHEET:** [cheatsheet_Backend_Part_3.md](./06_Backend/Part_3_Auth_JWT_Refresh_OTP/00_CHEATSHEET/cheatsheet_Backend_Part_3.md)
+- **01_Introduction:** [introduction_Backend_Part_3.md](./06_Backend/Part_3_Auth_JWT_Refresh_OTP/01_Introduction/introduction_Backend_Part_3.md)
+- **02_What_is_Authentication_and_How_It_Works:** [authentication_fundamentals_Backend_Part_3.md](./06_Backend/Part_3_Auth_JWT_Refresh_OTP/02_What_is_Authentication_and_How_It_Works/authentication_fundamentals_Backend_Part_3.md)
+- **03_Registering_User_and_Identifying_Requests:** [config.js](./06_Backend/Part_3_Auth_JWT_Refresh_OTP/03_Registering_User_and_Identifying_Requests/src/config/config.js) | [auth.controller.js](./06_Backend/Part_3_Auth_JWT_Refresh_OTP/03_Registering_User_and_Identifying_Requests/src/controllers/auth.controller.js) | [app.js](./06_Backend/Part_3_Auth_JWT_Refresh_OTP/03_Registering_User_and_Identifying_Requests/src/app.js)
+- **04_Access_Refresh_Tokens_and_Rotation:** [access_refresh_tokens_Backend_Part_3.md](./06_Backend/Part_3_Auth_JWT_Refresh_OTP/04_Access_Refresh_Tokens_and_Rotation/access_refresh_tokens_Backend_Part_3.md) | [refresh.controller.js](./06_Backend/Part_3_Auth_JWT_Refresh_OTP/04_Access_Refresh_Tokens_and_Rotation/src/controllers/refresh.controller.js)
+- **05_Sessions_Logout_and_Logout_All_Devices:** [session.model.js](./06_Backend/Part_3_Auth_JWT_Refresh_OTP/05_Sessions_Logout_and_Logout_All_Devices/src/models/session.model.js) | [session.controller.js](./06_Backend/Part_3_Auth_JWT_Refresh_OTP/05_Sessions_Logout_and_Logout_All_Devices/src/controllers/session.controller.js)
+- **06_OTP_Based_Authentication:** [otp_authentication_Backend_Part_3.md](./06_Backend/Part_3_Auth_JWT_Refresh_OTP/06_OTP_Based_Authentication/otp_authentication_Backend_Part_3.md) | [otp.model.js](./06_Backend/Part_3_Auth_JWT_Refresh_OTP/06_OTP_Based_Authentication/src/models/otp.model.js) | [otp.controller.js](./06_Backend/Part_3_Auth_JWT_Refresh_OTP/06_OTP_Based_Authentication/src/controllers/otp.controller.js)
+
+</blockquote>
+
+</details>
 
 </blockquote>
 
