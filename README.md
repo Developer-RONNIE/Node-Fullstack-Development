@@ -163,3 +163,28 @@ Each module pairs concise Markdown guides and 3-part cheatsheets with runnable `
 </blockquote>
 
 </details>
+
+<details>
+<summary><strong>05 — TypeScript</strong></summary>
+
+<blockquote>
+
+- **00_CHEATSHEET:** [cheatsheet_TypeScript.md](./05_TypeScript/00_CHEATSHEET/cheatsheet_TypeScript.md)
+- **01_Introduction:** [introduction_TypeScript.md](./05_TypeScript/01_Introduction/introduction_TypeScript.md)
+- **02_Environment_and_Project_Setup:** [environment_and_setup_TypeScript.md](./05_TypeScript/02_Environment_and_Project_Setup/environment_and_setup_TypeScript.md)
+- **03_Basic_Types_and_Primitives:** [tsconfig.json](./05_TypeScript/03_Basic_Types_and_Primitives/tsconfig.json) | [app.ts](./05_TypeScript/03_Basic_Types_and_Primitives/app.ts)
+- **04_Enums_and_Special_Types:** [tsconfig.json](./05_TypeScript/04_Enums_and_Special_Types/tsconfig.json) | [app.ts](./05_TypeScript/04_Enums_and_Special_Types/app.ts)
+- **05_Type_Inference_and_Annotations:** [tsconfig.json](./05_TypeScript/05_Type_Inference_and_Annotations/tsconfig.json) | [app.ts](./05_TypeScript/05_Type_Inference_and_Annotations/app.ts)
+- **06_Interfaces_and_Type_Aliases:** [tsconfig.json](./05_TypeScript/06_Interfaces_and_Type_Aliases/tsconfig.json) | [app.ts](./05_TypeScript/06_Interfaces_and_Type_Aliases/app.ts)
+- **07_Classes_and_Constructors:** [tsconfig.json](./05_TypeScript/07_Classes_and_Constructors/tsconfig.json) | [app.ts](./05_TypeScript/07_Classes_and_Constructors/app.ts)
+- **08_Access_Modifiers_and_Properties:** [tsconfig.json](./05_TypeScript/08_Access_Modifiers_and_Properties/tsconfig.json) | [app.ts](./05_TypeScript/08_Access_Modifiers_and_Properties/app.ts)
+- **09_Getters_Setters_Static_Abstract:** [tsconfig.json](./05_TypeScript/09_Getters_Setters_Static_Abstract/tsconfig.json) | [app.ts](./05_TypeScript/09_Getters_Setters_Static_Abstract/app.ts)
+- **10_Functions_Overloading_and_Rest:** [tsconfig.json](./05_TypeScript/10_Functions_Overloading_and_Rest/tsconfig.json) | [app.ts](./05_TypeScript/10_Functions_Overloading_and_Rest/app.ts)
+- **11_Generics:** [tsconfig.json](./05_TypeScript/11_Generics/tsconfig.json) | [app.ts](./05_TypeScript/11_Generics/app.ts)
+- **12_Modules:** [tsconfig.json](./05_TypeScript/12_Modules/tsconfig.json) | [payment.ts](./05_TypeScript/12_Modules/payment.ts) | [app.ts](./05_TypeScript/12_Modules/app.ts)
+- **13_Type_Assertions_and_Casting:** [tsconfig.json](./05_TypeScript/13_Type_Assertions_and_Casting/tsconfig.json) | [app.ts](./05_TypeScript/13_Type_Assertions_and_Casting/app.ts)
+- **14_Type_Guards_and_Narrowing:** [tsconfig.json](./05_TypeScript/14_Type_Guards_and_Narrowing/tsconfig.json) | [app.ts](./05_TypeScript/14_Type_Guards_and_Narrowing/app.ts)
+
+</blockquote>
+
+</details>
