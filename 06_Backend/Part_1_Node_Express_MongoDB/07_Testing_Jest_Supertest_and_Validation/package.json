@@ -1,0 +1,19 @@
+{
+  "name": "07-testing-jest-supertest-validation",
+  "version": "1.0.0",
+  "description": "Express API with express-validator middleware and Jest + Supertest integration tests",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "npx nodemon server.js",
+    "test": "jest"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "express-validator": "^7.2.1"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0"
+  }
+}
