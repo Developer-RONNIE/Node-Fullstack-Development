@@ -1,0 +1,19 @@
+{
+  "name": "03-register-and-identify-requests",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "ESM Express auth server with Morgan, crypto password hashing, JWT, and /get-me",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "npx nodemon server.js"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.10.0",
+    "morgan": "^1.10.0"
+  }
+}
