@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+:root {
+  --c1: #09122c;
+  --c2: #162447;
+  --c3: #1f4068;
+  --c4: #38bdf8;
+}
+
+* {
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+#bottom-gradient {
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.9));
+}
