@@ -8,6 +8,25 @@ Each module pairs concise Markdown guides and 3-part cheatsheets with runnable `
 ## Table of Contents
 
 <details>
+<summary><strong>Quick Revision — All Cheatsheets</strong></summary>
+
+<blockquote>
+
+- **01 — HTML, CSS &amp; JavaScript:** [cheatsheet_HTML_CSS_JS.md](./01_HTML_CSS_JS/00_CHEATSHEET/cheatsheet_HTML_CSS_JS.md)
+- **02 — Responsive Web Development:** [cheatsheet_Responsive_Web_Development.md](./02_Responsive_Web_Development/00_CHEATSHEET/cheatsheet_Responsive_Web_Development.md)
+- **03 — JavaScript Mastery (Part 1 — Basics):** [cheatsheet_JS_Mastery_Part_1.md](./03_JavaScript_Mastery/Part_1/00_CHEATSHEET/cheatsheet_JS_Mastery_Part_1.md)
+- **03 — JavaScript Mastery (Part 2 — DOM, Events &amp; Storage):** [cheatsheet_JS_Mastery_Part_2.md](./03_JavaScript_Mastery/Part_2/00_CHEATSHEET/cheatsheet_JS_Mastery_Part_2.md)
+- **03 — JavaScript Mastery (Part 3 — Scope, OOP &amp; Async):** [cheatsheet_JS_Mastery_Part_3.md](./03_JavaScript_Mastery/Part_3/00_CHEATSHEET/cheatsheet_JS_Mastery_Part_3.md)
+- **03 — JavaScript Mastery (Part 4 — Patterns &amp; Performance):** [cheatsheet_JS_Mastery_Part_4.md](./03_JavaScript_Mastery/Part_4/00_CHEATSHEET/cheatsheet_JS_Mastery_Part_4.md)
+- **04 — React (Part 1 — Basics):** [cheatsheet_React_Part_1_Basics.md](./04_React/Part_1_Basics/00_CHEATSHEET/cheatsheet_React_Part_1_Basics.md)
+- **04 — React (Part 2 — Redux Toolkit):** [cheatsheet_React_Part_2_Redux_Toolkit.md](./04_React/Part_2_Redux_Toolkit/00_CHEATSHEET/cheatsheet_React_Part_2_Redux_Toolkit.md)
+- **05 — TypeScript:** [cheatsheet_TypeScript.md](./05_TypeScript/00_CHEATSHEET/cheatsheet_TypeScript.md)
+
+</blockquote>
+
+</details>
+
+<details>
 <summary><strong>01 — HTML, CSS &amp; JavaScript</strong></summary>
 
 <blockquote>

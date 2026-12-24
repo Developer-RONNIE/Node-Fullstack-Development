@@ -71,20 +71,80 @@ function format(val: string | number) {
 
 ## 3. Interview Questions & Answers
 
-**Q1. What is the difference between `any` and `unknown` in TypeScript?**
+**Q1. [Easy | Common] What is TypeScript, and why use it over plain JavaScript?**
+- TypeScript is a statically typed superset of JavaScript that catches type mismatches at compile time, provides rich editor IntelliSense, and makes large codebases safer to refactor before compiling down to standard JS.
+
+**Q2. [Medium | Common] Does `tsc` stop compiling `.js` output when TypeScript detects a type error?**
+- By default, **no** — `tsc` reports the error in the terminal/editor but still emits the `.js` file unless `"noEmitOnError": true` is enabled in `tsconfig.json`.
+
+**Q3. [Medium | Common] What is the difference between `any` and `unknown` in TypeScript?**
 - `any` turns off TypeScript's type checking completely, allowing any operation without compiler errors. `unknown` is type-safe: it accepts any value, but you must narrow its type (e.g., `if (typeof x === "string")`) before calling type-specific methods.
 
-**Q2. What is the difference between `interface` and `type`?**
+**Q4. [Medium | Common] What is the difference between `interface` and `type`?**
 - `interface` is primarily for describing object shapes and supports **declaration merging** (two interfaces with the same name automatically merge). `type` can represent primitives, unions (`|`), intersections (`&`), and tuples, and throws an error if redeclared with the same name.
 
-**Q3. Explain `public`, `private`, and `protected` in TypeScript classes.**
+**Q5. [Easy | Common] What is a Tuple in TypeScript, and how does it differ from an Array?**
+- An Array (`number[]`) holds any number of items of a given type, whereas a Tuple (`[string, number]`) has a fixed length and enforces a specific type at each exact index.
+
+**Q6. [Easy | Common] What are `enum`s, and when are they useful?**
+- `enum` defines a named set of constant values (such as `UserRoles.ADMIN` or `StatusCodes.NOT_FOUND`), preventing typos and magic strings/numbers across an application.
+
+**Q7. [Easy | Common] What is the difference between `void` and `never`?**
+- A `void` function finishes normally and simply returns nothing (`undefined`). A `never` function never returns to the caller at all (e.g., it always throws an error or loops infinitely).
+
+**Q8. [Medium | Common] Explain `public`, `private`, and `protected` in TypeScript classes.**
 - `public` members are accessible everywhere. `private` members are accessible only inside the class where they are declared. `protected` members are accessible inside the defining class and any subclass that `extends` it, but not from outside instances.
 
-**Q4. What are Generics (`<T>`), and why not just use `any`?**
+**Q9. [Medium | Rare] What are Parameter Properties in TypeScript?**
+- Prefixing constructor parameters with an access modifier (`constructor(public name: string, private id: number)`) automatically declares and initializes those class properties without writing `this.name = name`.
+
+**Q10. [Medium | Rare] What is the difference between `readonly` and `const`?**
+- `const` applies to variables and prevents reassigning the variable itself. `readonly` applies to class or interface properties and prevents reassigning that property after object/instance initialization.
+
+**Q11. [Medium | Common] What is an `abstract` class?**
+- An `abstract` class is a base blueprint that cannot be instantiated directly with `new`; it holds shared properties/methods and `abstract` method signatures that subclasses must implement.
+
+**Q12. [Medium | Common] What are Generics (`<T>`), and why not just use `any`?**
 - Generics let functions, interfaces, and classes accept flexible types while **preserving type relationships and IntelliSense**. Using `any` loses all type safety and editor autocomplete.
 
-**Q5. What is Function Overloading in TypeScript?**
+**Q13. [Difficult | Common] What are Generic Constraints (`<T extends ...>`)?**
+- Generic constraints restrict what types `T` can accept (e.g., `function getLength<T extends { length: number }>(item: T)`), guaranteeing that `item.length` exists safely.
+
+**Q14. [Medium | Common] What is Function Overloading in TypeScript?**
 - Declaring multiple function call signatures (with different parameter/return types) above a single implementation function that handles all cases using type narrowing.
 
-**Q6. What is the difference between `void` and `never`?**
-- A `void` function finishes normally and simply returns nothing (`undefined`). A `never` function never returns to the caller at all (e.g., it always throws an error or loops infinitely).
+**Q15. [Medium | Rare] What is the difference between Type Assertion (`as Type`) and Type Casting?**
+- **Type Assertion** (`val as string`) is purely a compile-time hint to TypeScript with zero runtime effect. **Type Casting** (`Number("42")`) actually converts the value at runtime.
+
+**Q16. [Medium | Rare] What does the Non-Null Assertion Operator (`!`) do?**
+- Putting `!` after an expression (`name!`) tells the TypeScript compiler that you guarantee the value is neither `null` nor `undefined` at that point.
+
+**Q17. [Medium | Common] What are Type Guards (`typeof`, `instanceof`)?**
+- Runtime conditional checks that narrow a broad union type (`string | number` or `TvRemote | CarRemote`) down to a specific type inside that `if` branch so TypeScript unlocks type-specific methods.
+
+**Q18. [Easy | Common] What is `tsc --init` and what is `tsconfig.json` used for?**
+- `tsc --init` generates `tsconfig.json`, the project configuration file where you define TypeScript compiler options (`strict`, `target`, `module`, `noEmitOnError`, `outDir`).
+
+**Q19. [Easy | Common] What does `tsc --watch` do?**
+- Runs the TypeScript compiler in watch mode so every time you save a `.ts` file, it automatically recompiles to `.js` in real time.
+
+**Q20. [Medium | Common] What is Type Inference vs Type Annotation?**
+- **Type Inference** lets TypeScript automatically deduce a variable's type from its initial value (`let x = 10` -> `number`). **Type Annotation** explicitly declares the type (`let x: number = 10`).
+
+**Q21. [Medium | Common] What is the difference between Union (`|`) and Intersection (`&`) types?**
+- A **Union** (`string | number`) allows a value to be **any one** of the listed types. An **Intersection** (`User & Admin`) combines multiple types so a value must satisfy **all** of them simultaneously.
+
+**Q22. [Medium | Rare] What is Declaration Merging in TypeScript?**
+- When two `interface` declarations share the same name in the same scope, TypeScript automatically merges their properties into a single interface (`type` aliases do not support this).
+
+**Q23. [Medium | Common] How do Optional Properties (`?`) work in Interfaces and Functions?**
+- Adding `?` before `:` (`gender?: string`) marks a property or parameter as optional (equivalent to `string | undefined`). Note: a function parameter cannot have both `?` and a default `=` value.
+
+**Q24. [Medium | Rare] What are Getters (`get`) and Setters (`set`) in TypeScript classes?**
+- Special accessor methods that look like regular property reads/writes from outside (`user.name`, `user.name = "Sam"`) while running validation or formatting logic underneath.
+
+**Q25. [Medium | Common] What are `static` members in a class, and when are they used?**
+- Properties or methods prefixed with `static` belong to the **class itself** rather than instances (`Math.PI`, `Helper.getRandom()`), so they are accessed without `new`.
+
+**Q26. [Difficult | Rare] What are String Literal Types in TypeScript, and why do they sometimes clash with Generic `<T>` return types?**
+- A hardcoded string like `"hello"` has the literal type `"hello"` (a subtype of `string`), not generic `T`. Returning `"hello"` from a function typed `: T` requires `"hello" as T` so TypeScript accepts it.

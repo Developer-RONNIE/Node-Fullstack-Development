@@ -204,47 +204,83 @@ heading.addEventListener("click", function () {
 
 ## 3. Interview Questions & Answers
 
-1. **Q: Is HTML a programming language?**
+1. **[Easy | Common] Is HTML a programming language?**
    - **A:** No. HTML is a **Markup Language** that uses tags to structure content; it does not execute logic, loops, or computations.
 
-2. **Q: What is the difference between `<head>` and `<body>` in HTML?**
+2. **[Easy | Common] What is the purpose of the `<!DOCTYPE html>` declaration?**
+   - **A:** It tells the browser to render the document in **standards mode** (HTML5) instead of falling back to legacy quirks mode.
+
+3. **[Easy | Common] What is the difference between `<head>` and `<body>` in HTML?**
    - **A:** `<head>` stores document metadata and external links (title, charset, viewport, CSS), whereas `<body>` holds all content rendered visibly on the page.
 
-3. **Q: Why does `<video autoplay>` often fail without `muted`?**
-   - **A:** Modern browsers block auto-playing videos with audio to protect user experience; adding `muted` allows `autoplay` to run.
-
-4. **Q: Why use Semantic HTML (`<nav>`, `<main>`, `<section>`) instead of only `<div>`?**
+4. **[Easy | Common] Why use Semantic HTML (`<nav>`, `<main>`, `<section>`, `<article>`) instead of only `<div>`?**
    - **A:** Semantic tags communicate structure and meaning to browsers, search engines (**SEO**), and screen readers (**accessibility**).
 
-5. **Q: What is the difference between `margin` and `padding`?**
+5. **[Easy | Common] What is the difference between `block`, `inline`, and `inline-block` elements?**
+   - **A:** `block` elements take full width and start on a new line (`<div>`, `<p>`); `inline` elements sit on the same line and ignore `width`/`height` (`<span>`, `<a>`); `inline-block` sits inline while respecting `width`, `height`, `margin`, and `padding`.
+
+6. **[Medium | Rare] Why does `<video autoplay>` often fail without `muted`?**
+   - **A:** Modern browsers block auto-playing videos with audio to protect user experience; adding `muted` allows `autoplay` to run.
+
+7. **[Easy | Common] What is the difference between `margin` and `padding`?**
    - **A:** `margin` adds space **outside** an element's border (separating it from neighbors), while `padding` adds space **inside** the border (between the border and content).
 
-6. **Q: What does `box-sizing: border-box` do?**
-   - **A:** It includes `padding` and `border` inside the declared `width` and `height`, preventing elements from growing larger than specified.
+8. **[Medium | Common] Explain the CSS Box Model and `box-sizing: border-box` vs `content-box`.**
+   - **A:** Every element is a box of content + padding + border + margin. Under `content-box` (default), `width`/`height` apply only to content; under `border-box`, `padding` and `border` are included inside the declared `width` and `height`.
 
-7. **Q: When should you use `id` vs. `class` in CSS?**
-   - **A:** Use `id` (`#`) for a single unique element, and `class` (`.`) to apply shared styles across multiple elements.
+9. **[Medium | Common] How does CSS Specificity work?**
+   - **A:** When multiple rules target the same element, specificity decides the winner in order: Inline styles > IDs (`#id`) > Classes/attributes/pseudo-classes (`.class`) > Elements/pseudo-elements (`div`). (`!important` overrides normal specificity.)
 
-8. **Q: How do you center an element using `position: absolute`, and how do you keep it inside a parent?**
-   - **A:** Set `top: 50%; left: 50%; transform: translate(-50%, -50%);`. To anchor it to a specific parent instead of the viewport, give the parent `position: relative;`.
+10. **[Medium | Common] What is the difference between `display: none`, `visibility: hidden`, and `opacity: 0`?**
+    - **A:** `display: none` removes the element from layout flow (takes no space); `visibility: hidden` hides it while preserving its space; `opacity: 0` makes it transparent while keeping both its space and click interactivity.
 
-9. **Q: In Flexbox, what is the difference between `justify-content` and `align-items`?**
-   - **A:** `justify-content` aligns items along the **main axis** (horizontal by default), while `align-items` aligns items along the **cross axis** (vertical by default). `display: flex` is always placed on the **parent**.
+11. **[Easy | Common] When should you use `id` vs. `class` in CSS?**
+    - **A:** Use `id` (`#`) for a single unique element, and `class` (`.`) to apply shared styles across multiple elements.
 
-10. **Q: Where should `<script src="script.js"></script>` be placed in HTML, and why?**
-    - **A:** Right before the closing `</body>` tag, so the HTML DOM is parsed before JavaScript runs and queries elements.
+12. **[Medium | Common] How do you center an element using `position: absolute`, and how do you keep it inside a parent?**
+    - **A:** Set `top: 50%; left: 50%; transform: translate(-50%, -50%);`. To anchor it to a specific parent instead of the viewport, give the parent `position: relative;`.
 
-11. **Q: What is the difference between `==` and `===` in JavaScript?**
+13. **[Easy | Common] In Flexbox, what is the difference between `justify-content` and `align-items`?**
+    - **A:** `justify-content` aligns items along the **main axis** (horizontal by default), while `align-items` aligns items along the **cross axis** (vertical by default). `display: flex` is always placed on the **parent**.
+
+14. **[Easy | Common] Where should `<script src="script.js"></script>` be placed in HTML, and why?**
+    - **A:** Right before the closing `</body>` tag (or in `<head>` with `defer`), so the HTML DOM is parsed before JavaScript runs and queries elements.
+
+15. **[Easy | Common] What is the difference between `==` and `===` in JavaScript?**
     - **A:** `==` checks **value** equality with type coercion (`10 == "10"` is `true`), while `===` checks **both value and type** (`10 === "10"` is `false`).
 
-12. **Q: What is the difference between `var`, `let`, and `const`?**
-    - **A:** `var` is older (ES5) and leaks out of block `{}` scopes; `let` and `const` (ES6) are block-scoped, and `const` prevents reassignment.
+16. **[Easy | Common] What is the difference between `var`, `let`, and `const`?**
+    - **A:** `var` is older (ES5) and function-scoped (leaks out of `{}` blocks); `let` and `const` (ES6) are block-scoped, and `const` prevents reassignment.
 
-13. **Q: What is the difference between `undefined`, `null`, and `NaN`?**
-    - **A:** `undefined` means a variable was declared without a value; `null` is an intentional "empty/nothing" value; `NaN` (Not a Number) is the result of an invalid numeric operation (e.g., `10 * "abc"`).
+17. **[Medium | Common] What is the difference between `undefined`, `null`, and `NaN`?**
+    - **A:** `undefined` means a variable was declared without a value; `null` is an intentional empty value; `NaN` (Not a Number) is the result of a failed numeric operation (e.g., `10 * "abc"`).
 
-14. **Q: What is a Higher-Order Function and a Method?**
+18. **[Medium | Common] What is a Higher-Order Function and a Method?**
     - **A:** A **Higher-Order Function** takes a function as an argument or returns one (e.g., `arr.forEach(...)`). A **Method** is a function stored as a property inside an object.
 
-15. **Q: What are the 4 Pillars of DOM Manipulation?**
+19. **[Easy | Common] What are the 4 Pillars of DOM Manipulation?**
     - **A:** Selecting an element (`querySelector`), changing HTML (`innerHTML`), changing CSS (`.style` in camelCase), and attaching event listeners (`addEventListener`).
+
+20. **[Easy | Common] What is the `alt` attribute on `<img>` tags used for?**
+    - **A:** It provides fallback text if the image fails to load and is read aloud by screen readers for accessibility and image SEO.
+
+21. **[Medium | Common] What is the difference between `<script>`, `<script async>`, and `<script defer>`?**
+    - **A:** Normal `<script>` pauses HTML parsing to download and execute. `async` downloads in parallel and executes immediately when ready (order not guaranteed). `defer` downloads in parallel and executes in order after HTML parsing finishes.
+
+22. **[Medium | Rare] What is the difference between `<ol>`, `<ul>`, and `<dl>` in HTML?**
+    - **A:** `<ol>` creates a numbered ordered list, `<ul>` creates a bulleted unordered list, and `<dl>` creates a description list of `<dt>` terms and `<dd>` definitions.
+
+23. **[Easy | Common] What does `position: relative` vs `position: fixed` vs `position: sticky` do?**
+    - **A:** `relative` offsets an element from its normal position while keeping its space; `fixed` pins it to the viewport even on scroll; `sticky` acts relative until a scroll threshold is reached, then sticks like `fixed` inside its parent.
+
+24. **[Medium | Common] What is `z-index`, and when does it work?**
+    - **A:** `z-index` controls the vertical stacking order of overlapping elements, but it only works on positioned elements (`relative`, `absolute`, `fixed`, `sticky`) or flex/grid children.
+
+25. **[Medium | Rare] What is the difference between `overflow: hidden`, `overflow: scroll`, and `overflow: auto`?**
+    - **A:** `hidden` clips overflowing content; `scroll` always shows scrollbars; `auto` shows scrollbars only when content actually overflows.
+
+26. **[Easy | Common] What is the difference between `textContent` and `innerHTML`?**
+    - **A:** `textContent` inserts/reads plain text safely without parsing HTML tags; `innerHTML` parses and renders HTML tags inside the string.
+
+27. **[Medium | Common] What is the difference between `push()`/`pop()` and `shift()`/`unshift()` in JavaScript arrays?**
+    - **A:** `push`/`pop` add or remove elements at the **end** of an array; `unshift`/`shift` add or remove elements at the **beginning** of an array.

@@ -88,20 +88,80 @@ async function loadUsers() {
 
 ## 3. Interview Questions & Answers
 
-**Q1. What is the difference between Lexical Scoping and Dynamic Scoping?**
+**Q1. [Medium | Common] What is the difference between Lexical Scoping and Dynamic Scoping?**
 - In lexical scoping (used by JavaScript), a function's variable lookup depends on where the function was defined in the source code. In dynamic scoping, it would depend on where the function was called from.
 
-**Q2. How does the `this` keyword behave differently in regular functions vs arrow functions?**
+**Q2. [Difficult | Common] What happens inside an Execution Context's two phases?**
+- In the **Memory Creation Phase**, JavaScript allocates memory for variables (`undefined` for `var`, uninitialized for `let`/`const`) and stores function declarations in full. In the **Code Execution Phase**, code runs line by line and assigns actual values.
+
+**Q3. [Medium | Common] Classic Output Trap: Why does a `for` loop with `var` + `setTimeout` print the final number every time, while `let` prints `0, 1, 2...`?**
+- `var` is function-scoped, so all `setTimeout` callbacks share the exact same `i` variable (which has reached the end value by the time timers run). `let` is block-scoped, creating a fresh binding per iteration.
+
+**Q4. [Medium | Common] How does the `this` keyword behave differently in regular functions vs arrow functions?**
 - Regular functions determine `this` dynamically at call time based on how they are called. Arrow functions do not have their own `this`; they inherit `this` lexically from their enclosing scope.
 
-**Q3. What is the difference between `call()`, `apply()`, and `bind()`?**
+**Q5. [Medium | Common] Why does `this` get lost inside a DOM event listener or callback, and how do you fix it?**
+- In `btn.addEventListener("click", obj.method)`, `this` inside `method` becomes `btn` (the DOM element) instead of `obj`. Fix it using `obj.method.bind(obj)` or wrapping in an arrow function `() => obj.method()`.
+
+**Q6. [Medium | Common] What is the difference between `call()`, `apply()`, and `bind()`?**
 - `call` and `apply` invoke the function immediately with a specified `this` value (`call` takes individual arguments, `apply` takes an array). `bind` returns a new function with `this` permanently bound so it can be called later.
 
-**Q4. How does Prototypal Inheritance differ from Classical Inheritance?**
+**Q7. [Difficult | Rare] What does the `new` keyword do when calling a constructor function?**
+- It creates a new empty object `{}`, links its `[[Prototype]]` to the constructor's `prototype`, binds `this` to that new object, executes the constructor body, and implicitly returns `this`.
+
+**Q8. [Medium | Common] What is the difference between `prototype` and `__proto__`?**
+- `prototype` is a property on constructor functions/classes where shared methods are defined. `__proto__` (or `Object.getPrototypeOf(obj)`) is the internal link on an instance pointing to its constructor's `prototype`.
+
+**Q9. [Medium | Common] How does Prototypal Inheritance differ from Classical Inheritance?**
 - Classical inheritance (or ES6 `class` syntax) models blueprints (`class` -> `extends`) that instantiate objects. Prototypal inheritance links one object directly to another object via `Object.create()` or `prototype`, allowing direct property/method delegation without classes.
 
-**Q5. What is Callback Hell, and how do Promises and `async`/`await` solve it?**
+**Q10. [Easy | Common] What is the role of `super()` inside a subclass constructor?**
+- `super()` invokes the parent class's `constructor` to initialize inherited properties and must be called before accessing `this` in the subclass constructor.
+
+**Q11. [Medium | Common] What is Callback Hell, and how do Promises and `async`/`await` solve it?**
 - Callback Hell happens when multiple asynchronous callbacks are nested inside each other, creating unreadable, hard-to-debug code. Promises flatten the chain with `.then()`/`.catch()`, and `async`/`await` makes async flows read sequentially with standard `try`/`catch` error handling.
 
-**Q6. Why do we call `response.json()` after `await fetch(url)`?**
+**Q12. [Easy | Common] What are the three states of a Promise?**
+- `pending` (initial state), `fulfilled` (operation succeeded via `resolve`), and `rejected` (operation failed via `reject`). Once settled, a Promise cannot change state again.
+
+**Q13. [Medium | Common] What is the difference between `Promise.all()`, `Promise.race()`, and `Promise.allSettled()`?**
+- `Promise.all` resolves when all promises succeed (or rejects immediately if any one fails); `Promise.allSettled` waits for all to finish regardless of pass/fail; `Promise.race` settles as soon as the first promise settles.
+
+**Q14. [Medium | Common] Why do we call `response.json()` after `await fetch(url)`?**
 - `fetch()` resolves to a `Response` object containing headers and a readable stream, not the parsed data itself. `response.json()` asynchronously reads and parses the response body into a JavaScript object/array.
+
+**Q15. [Medium | Rare] Does `fetch()` reject on HTTP 404 or 500 errors?**
+- No! `fetch()` only rejects on network failures or aborted requests. For 4xx/5xx responses, `response.ok` is `false`, so you should explicitly check `if (!response.ok) throw new Error(...)`.
+
+**Q16. [Easy | Common] What is the difference between Global Scope, Function Scope, and Block Scope?**
+- **Global scope** is accessible everywhere; **Function scope** (`var`) is restricted to the enclosing function; **Block scope** (`let`, `const`) is restricted to `{ ... }` blocks such as `if` and `for`.
+
+**Q17. [Medium | Common] What is the Scope Chain in JavaScript?**
+- When a variable is referenced, JavaScript checks the current local scope first and walks outward through parent lexical scopes until it finds the variable or reaches the global scope (throwing `ReferenceError` if missing).
+
+**Q18. [Medium | Common] What is `this` in the global scope (browser) vs inside a regular function in strict mode?**
+- In the browser global scope, `this` refers to `window`. Inside a standalone regular function, `this` is `window` in non-strict mode and `undefined` in `"use strict"` mode.
+
+**Q19. [Difficult | Common] How do you implement a custom `Function.prototype.myBind` polyfill?**
+- Return a wrapper function that captures `context` and preset `args`, and calls `fn.apply(context, [...args, ...laterArgs])`.
+
+**Q20. [Medium | Common] Why are methods in ES6 classes placed on `ClassName.prototype` rather than copied onto every instance?**
+- Placing methods on the prototype stores them **once in memory** and shares them across all instances, saving memory compared to creating duplicate functions inside `constructor`.
+
+**Q21. [Medium | Rare] What does `Object.create(proto)` do?**
+- It creates a brand-new empty object whose hidden `[[Prototype]]` points directly to `proto`, enabling pure prototypal inheritance without constructor functions or classes.
+
+**Q22. [Easy | Common] What is the difference between Synchronous and Asynchronous code?**
+- Synchronous code runs sequentially one line at a time (blocking until finished); asynchronous code initiates long-running work (timers, network requests) without blocking the main thread.
+
+**Q23. [Medium | Common] How does `try / catch / finally` work with `async / await`?**
+- `try` wraps awaited Promises; if any awaited Promise rejects, control jumps to `catch (err)`; `finally` always runs afterward regardless of success or failure (ideal for hiding loading spinners).
+
+**Q24. [Easy | Common] What are the four main HTTP methods and their purposes?**
+- `GET` retrieves data, `POST` creates new data, `PUT`/`PATCH` updates existing data, and `DELETE` removes data.
+
+**Q25. [Medium | Rare] Why do we set `headers: { "Content-Type": "application/json" }` on `fetch` `POST` requests?**
+- It tells the backend server that the `JSON.stringify(payload)` body should be parsed as JSON rather than plain text.
+
+**Q26. [Medium | Common] What is the difference between `.then()/.catch()` chaining and `async/await`?**
+- Both handle Promises under the hood, but `async/await` avoids nested `.then()` chains and lets you handle both synchronous and asynchronous errors uniformly inside `try/catch`.
