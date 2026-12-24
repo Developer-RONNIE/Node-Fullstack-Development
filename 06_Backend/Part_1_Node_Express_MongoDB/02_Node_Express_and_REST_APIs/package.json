@@ -1,0 +1,13 @@
+{
+  "name": "02-node-express-rest-apis",
+  "version": "1.0.0",
+  "description": "In-memory Notes REST API demonstrating Express routing, HTTP methods, and status codes",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "npx nodemon server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
